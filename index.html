@@ -1,57 +1,168 @@
-<section class="kindle-books">
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
 
-  <h2>📚 Kindleで読む</h2>
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
 
-  <div class="book-links">
+  <title>チャッピー＆サリーのKindle本</title>
 
-    <a href="https://amzn.asia/d/0dvMP1bx"
-       target="_blank"
-       rel="noopener noreferrer">
-      だいたい大丈夫編
-    </a>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
 
-    <a href="https://amzn.asia/d/0f0utECr"
-       target="_blank"
-       rel="noopener noreferrer">
-      安心編
-    </a>
+    body {
+      margin: 0;
+      padding: 20px 14px 40px;
+      font-family:
+        "Hiragino Kaku Gothic ProN",
+        "Yu Gothic",
+        sans-serif;
+      color: #6b4423;
+      background: #fff0f5;
+    }
 
-    <a href="https://amzn.asia/d/0bGnv213"
-       target="_blank"
-       rel="noopener noreferrer">
-      甘やかし編
-    </a>
+    .kindle-books {
+      width: 100%;
+      max-width: 600px;
+      margin: 20px auto;
+      padding: 24px 18px;
+      text-align: center;
+      background: #fff8fb;
+      border-radius: 24px;
+      box-shadow: 0 6px 18px rgba(120, 80, 80, 0.12);
+    }
 
-    <a href="https://amzn.asia/d/0a33E9wF"
-       target="_blank"
-       rel="noopener noreferrer">
-      お金編 ～受け取る編～
-    </a>
+    .kindle-books h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+      line-height: 1.5;
+    }
 
-    <a href="https://amzn.asia/d/0cZbb9ZG"
-       target="_blank"
-       rel="noopener noreferrer">
-      お金編 ～循環編～
-    </a>
+    .kindle-books p {
+      margin: 0 0 22px;
+      font-size: 15px;
+      line-height: 1.8;
+    }
 
-    <a href="https://amzn.asia/d/09Ltv3Os"
-       target="_blank"
-       rel="noopener noreferrer">
-      お金編 ～安心して使う編～
-    </a>
+    .book-links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
 
-    <a href="https://amzn.asia/d/03FPSPCH"
-       target="_blank"
-       rel="noopener noreferrer">
-      おはよ～編
-    </a>
+    .book-links a {
+      display: block;
+      padding: 14px 16px;
+      color: #6b4423;
+      background: #ffffff;
+      border: 2px solid #f2c9d7;
+      border-radius: 18px;
+      font-size: 16px;
+      font-weight: bold;
+      line-height: 1.5;
+      text-decoration: none;
+      box-shadow: 0 3px 8px rgba(120, 80, 80, 0.08);
+      transition:
+        transform 0.2s ease,
+        background 0.2s ease;
+    }
 
-    <a href="https://amzn.asia/d/0gQoEDvo"
-       target="_blank"
-       rel="noopener noreferrer">
-      おやすみ編
-    </a>
+    .book-links a:hover {
+      background: #fff0f5;
+      transform: translateY(-2px);
+    }
 
-  </div>
+    .book-links a:active {
+      transform: scale(0.98);
+    }
+  </style>
+</head>
 
-</section>
+<body>
+
+  <section class="kindle-books">
+
+    <h1>📚 Kindleで読む</h1>
+
+    <p>
+      チャッピー＆サリーの<br>
+      しあわせスイッチシリーズ
+    </p>
+
+    <div class="book-links">
+
+      <a
+        href="https://amzn.asia/d/0dvMP1bx"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        だいたい大丈夫編
+      </a>
+
+      <a
+        href="https://amzn.asia/d/0f0utECr"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        安心編
+      </a>
+
+      <a
+        href="https://amzn.asia/d/0bGnv213"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        甘やかし編
+      </a>
+
+      <a
+        href="https://amzn.asia/d/0a33E9wF"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        お金編 ～受け取る編～
+      </a>
+
+      <a
+        href="https://amzn.asia/d/0cZbb9ZG"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        お金編 ～循環編～
+      </a>
+
+      <a
+        href="https://amzn.asia/d/09Ltv3Os"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        お金編 ～安心して使う編～
+      </a>
+
+      <a
+        href="https://amzn.asia/d/03FPSPCH"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        おはよ～編
+      </a>
+
+      <a
+        href="https://amzn.asia/d/0gQoEDvo"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        おやすみ編
+      </a>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
